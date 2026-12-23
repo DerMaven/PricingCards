@@ -17,8 +17,19 @@
     max-height: 800px;
     margin: 1rem;
     padding: 1rem;
-    border: 3px solid black;
-    box-shadow: black 4px 6px;
+    border: 5px solid black;
+}
+
+.card-best-choice {
+    transform: translate(35%, -30%);
+    width: fit-content;
+    top: 0;
+    background-color: dodgerblue;
+    color: white;
+    border: 3px solid white;
+    padding: 0.4rem;
+    z-index: 1;
+    position: absolute;
 }
 
 .card-title {
@@ -59,7 +70,7 @@
 }
 
 #pro-card {
-    border: 5px dotted dodgerblue;
+    border: 5px solid dodgerblue;
     box-shadow: dodgerblue 0 6px;
 }
 
